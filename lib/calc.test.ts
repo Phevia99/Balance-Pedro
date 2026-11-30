@@ -21,15 +21,15 @@ const entrada = (p = parametros[0], rate = 1038.61) => ({
 test("cifras de VERIFICACION.md", () => {
   const r = calcular(entrada());
   assert.equal(r.etoro.monto, 8776255);
-  assert.equal(r.patrimonio, 86313431);
-  assert.equal(r.liquido, 63813431);
+  assert.equal(r.patrimonio, 88279345);
+  assert.equal(r.liquido, 65779345);
   assert.equal(r.acciones, 22500000);
   assert.equal(r.meses, 44);
-  assert.equal(r.ahorro, 1961669);
-  assert.equal(r.proyeccion12, 109853458);
-  assert.equal(r.deudaTC, -31332237);
-  assert.equal(r.kaiken, 30358318);
-  assert.equal(r.netoTcKaiken, -973919);
+  assert.equal(r.ahorro, 2006349);
+  assert.equal(r.proyeccion12, 112355530);
+  assert.equal(r.deudaTC, -536319);
+  assert.equal(r.kaiken, 0);
+  assert.equal(r.netoTcKaiken, -536319);
   assert.equal(r.banchile.aportado, 41435832);
   assert.equal(r.banchile.etf, 12714334);
   assert.equal(r.banchile.fm, 28721498);
@@ -38,7 +38,8 @@ test("cifras de VERIFICACION.md", () => {
   assert.equal(usdConSigno(r.etoro.rentUsd), "+US$622");
   assert.equal(pct(r.etoro.rentPct), "+7,9%");
   const get = (n: string) => r.cuentas.find((c) => c.cuenta === n)!.monto_clp;
-  assert.equal(get("Banco"), 3442095);
+  assert.equal(get("Banco"), 4970409);
+  assert.equal(get("Deuda de Kaiken"), 0);
   assert.equal(get("Deudas de personas"), 69000);
   assert.equal(get("Galan (ASX: GLN)"), 0);
 });
@@ -64,13 +65,13 @@ test("orden de cubitos: positivas, ceros, negativas", () => {
   const r = calcular(entrada());
   assert.deepEqual(
     r.orden.map((c) => c.cuenta),
-    ["Banchile Inversiones", "Deuda de Kaiken", "Acciones IBH", "Etoro", "Banco", "Deudas de personas", "Galan (ASX: GLN)", "Deudas TC"],
+    ["Banchile Inversiones", "Acciones IBH", "Etoro", "Banco", "Deudas de personas", "Deuda de Kaiken", "Galan (ASX: GLN)", "Deudas TC"],
   );
 });
 
 test("cambiar un monto actualiza todo", () => {
   const p = { ...parametros[0], etoro_actual_usd: 9000 };
-  assert.notEqual(calcular(entrada(p)).patrimonio, 86313431);
+  assert.notEqual(calcular(entrada(p)).patrimonio, 88279345);
 });
 
 test("formato chileno", () => {

@@ -1,22 +1,23 @@
 # Verificación: cifras esperadas
 
-Con el dólar = 1.038,61 y fecha de hoy = 27 de noviembre de 2026 (44 meses con sueldo pagado), el sitio debe mostrar:
+Con el dólar = 1.038,61 y fecha de hoy = 27 de noviembre de 2026 (44 meses con sueldo pagado), el sitio debe mostrar
+(montos actualizados el 30 de noviembre de 2026; las pruebas de `lib/calc.test.ts` usan estas cifras):
 
 | Concepto | Valor esperado |
 |---|---|
 | Etoro en pesos | $8.776.255 |
-| Patrimonio total | $86.313.431 |
-| Líquido | $63.813.431 |
+| Patrimonio total | $88.279.345 |
+| Líquido | $65.779.345 |
 | Acciones IBH | $22.500.000 |
-| Ahorro mensual | $1.961.669 |
-| Proyección a 12 meses | $109.853.458 |
-| Deudas TC | −$31.332.237 (Visa $10.661.263 + Mastercard $20.670.974) |
-| Deuda de Kaiken | $30.358.318 |
-| Neto Kaiken − TC | −$973.919 |
+| Ahorro mensual | $2.006.349 |
+| Proyección a 12 meses | $112.355.530 |
+| Deudas TC | −$536.319 (Visa $390.705 + Mastercard $145.614) |
+| Deuda de Kaiken | $0 (la empresa ya no debe nada) |
+| Neto Kaiken − TC | −$536.319 |
 | Banchile aportado | $41.435.832 (ETF $12.714.334 + fondos mutuos $28.721.498) |
 | Banchile hoy / ganancia / rentabilidad | $52.500.000 / +$11.064.168 / +26,7% |
 | Etoro rentabilidad | +US$622 (+7,9%) |
-| Banco | $3.442.095 (cuentas $83.188 + $3.358.907) |
+| Banco | $4.970.409 (cuentas $83.188 + $2.537.221 + $2.350.000) |
 | Deudas de personas | $69.000 |
 | Galan (ASX: GLN) | $0 |
 

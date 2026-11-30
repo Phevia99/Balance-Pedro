@@ -8,14 +8,14 @@
  {
   "cuenta": "Banco",
   "tipo": "banco",
-  "monto_clp": 3442095,
-  "detalle": "Dos cuentas: 83.188 + 3.358.907"
+  "monto_clp": 4970409,
+  "detalle": "Tres cuentas: 83.188 + 2.537.221 + 2.350.000"
  },
  {
   "cuenta": "Deuda de Kaiken",
   "tipo": "por_cobrar",
-  "monto_clp": 30358318,
-  "detalle": "Lo que te debe la empresa"
+  "monto_clp": 0,
+  "detalle": "La empresa ya no te debe nada"
  },
  {
   "cuenta": "Deudas de personas",
@@ -38,7 +38,7 @@
  {
   "cuenta": "Deudas TC",
   "tipo": "deuda",
-  "monto_clp": -31332237,
-  "detalle": "Visa 10.661.263 + Mastercard 20.670.974"
+  "monto_clp": -536319,
+  "detalle": "Visa 390.705 + Mastercard 145.614"
  }
 ]
