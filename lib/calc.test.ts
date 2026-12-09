@@ -21,15 +21,15 @@ const entrada = (p = parametros[0], rate = 1038.61) => ({
 test("cifras de VERIFICACION.md", () => {
   const r = calcular(entrada());
   assert.equal(r.etoro.monto, 8776255);
-  assert.equal(r.patrimonio, 58138697);
-  assert.equal(r.liquido, 35638697);
+  assert.equal(r.patrimonio, 87317985);
+  assert.equal(r.liquido, 64817985);
   assert.equal(r.acciones, 22500000);
   assert.equal(r.meses, 44);
-  assert.equal(r.ahorro, 1321334);
-  assert.equal(r.proyeccion12, 73994705);
+  assert.equal(r.ahorro, 1984500);
+  assert.equal(r.proyeccion12, 111131981);
   assert.equal(r.deudaTC, -30701444);
-  assert.equal(r.kaiken, 0);
-  assert.equal(r.netoTcKaiken, -30701444);
+  assert.equal(r.kaiken, 29179288);
+  assert.equal(r.netoTcKaiken, -1522156);
   assert.equal(r.banchile.aportado, 41435832);
   assert.equal(r.banchile.etf, 12714334);
   assert.equal(r.banchile.fm, 28721498);
@@ -39,7 +39,7 @@ test("cifras de VERIFICACION.md", () => {
   assert.equal(pct(r.etoro.rentPct), "+7,9%");
   const get = (n: string) => r.cuentas.find((c) => c.cuenta === n)!.monto_clp;
   assert.equal(get("Banco"), 5001886);
-  assert.equal(get("Deuda de Kaiken"), 0);
+  assert.equal(get("Deuda de Kaiken"), 29179288);
   assert.equal(get("Deudas de personas"), 62000);
   assert.equal(get("Galan (ASX: GLN)"), 0);
 });
@@ -77,13 +77,13 @@ test("orden de cubitos: positivas, ceros, negativas", () => {
   const r = calcular(entrada());
   assert.deepEqual(
     r.orden.map((c) => c.cuenta),
-    ["Banchile Inversiones", "Acciones IBH", "Etoro", "Banco", "Deudas de personas", "Deuda de Kaiken", "Galan (ASX: GLN)", "Deudas TC"],
+    ["Banchile Inversiones", "Deuda de Kaiken", "Acciones IBH", "Etoro", "Banco", "Deudas de personas", "Galan (ASX: GLN)", "Deudas TC"],
   );
 });
 
 test("cambiar un monto actualiza todo", () => {
   const p = { ...parametros[0], etoro_actual_usd: 9000 };
-  assert.notEqual(calcular(entrada(p)).patrimonio, 58138697);
+  assert.notEqual(calcular(entrada(p)).patrimonio, 87317985);
 });
 
 test("formato chileno", () => {

@@ -6,14 +6,14 @@ Con el dólar = 1.038,61 y fecha de hoy = 27 de noviembre de 2026 (44 meses con 
 | Concepto | Valor esperado |
 |---|---|
 | Etoro en pesos | $8.776.255 |
-| Patrimonio total | $58.138.697 |
-| Líquido | $35.638.697 |
+| Patrimonio total | $87.317.985 |
+| Líquido | $64.817.985 |
 | Acciones IBH | $22.500.000 |
-| Ahorro mensual | $1.321.334 |
-| Proyección a 12 meses | $73.994.705 |
+| Ahorro mensual | $1.984.500 |
+| Proyección a 12 meses | $111.131.981 |
 | Deudas TC | −$30.701.444 (en pesos: Visa $10.037.200 + Mastercard $20.206.217; en dólares: US$211 + US$230 = US$441 → $458.027) |
-| Deuda de Kaiken | $0 (la empresa ya no debe nada) |
-| Neto Kaiken − TC | −$30.701.444 |
+| Deuda de Kaiken | $29.179.288 |
+| Neto Kaiken − TC | −$1.522.156 |
 | Banchile aportado | $41.435.832 (ETF $12.714.334 + fondos mutuos $28.721.498) |
 | Banchile hoy / ganancia / rentabilidad | $52.500.000 / +$11.064.168 / +26,7% |
 | Etoro rentabilidad | +US$622 (+7,9%) |

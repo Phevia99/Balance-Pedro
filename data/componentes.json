@@ -52,6 +52,11 @@
   "monto_clp": 3750000
  },
  {
+  "cuenta": "Deuda de Kaiken",
+  "componente": "Saldo a tu favor",
+  "monto_clp": 29179288
+ },
+ {
   "cuenta": "Deudas de personas",
   "componente": "Sergio",
   "monto_clp": 62000

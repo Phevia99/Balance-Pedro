@@ -14,8 +14,8 @@
  {
   "cuenta": "Deuda de Kaiken",
   "tipo": "por_cobrar",
-  "monto_clp": 0,
-  "detalle": "La empresa ya no te debe nada"
+  "monto_clp": 29179288,
+  "detalle": "Lo que te debe la empresa"
  },
  {
   "cuenta": "Deudas de personas",
