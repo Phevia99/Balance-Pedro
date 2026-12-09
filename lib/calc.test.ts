@@ -21,15 +21,15 @@ const entrada = (p = parametros[0], rate = 1038.61) => ({
 test("cifras de VERIFICACION.md", () => {
   const r = calcular(entrada());
   assert.equal(r.etoro.monto, 8776255);
-  assert.equal(r.patrimonio, 88279345);
-  assert.equal(r.liquido, 65779345);
+  assert.equal(r.patrimonio, 58138697);
+  assert.equal(r.liquido, 35638697);
   assert.equal(r.acciones, 22500000);
   assert.equal(r.meses, 44);
-  assert.equal(r.ahorro, 2006349);
-  assert.equal(r.proyeccion12, 112355530);
-  assert.equal(r.deudaTC, -536319);
+  assert.equal(r.ahorro, 1321334);
+  assert.equal(r.proyeccion12, 73994705);
+  assert.equal(r.deudaTC, -30701444);
   assert.equal(r.kaiken, 0);
-  assert.equal(r.netoTcKaiken, -536319);
+  assert.equal(r.netoTcKaiken, -30701444);
   assert.equal(r.banchile.aportado, 41435832);
   assert.equal(r.banchile.etf, 12714334);
   assert.equal(r.banchile.fm, 28721498);
@@ -38,9 +38,9 @@ test("cifras de VERIFICACION.md", () => {
   assert.equal(usdConSigno(r.etoro.rentUsd), "+US$622");
   assert.equal(pct(r.etoro.rentPct), "+7,9%");
   const get = (n: string) => r.cuentas.find((c) => c.cuenta === n)!.monto_clp;
-  assert.equal(get("Banco"), 4970409);
+  assert.equal(get("Banco"), 5001886);
   assert.equal(get("Deuda de Kaiken"), 0);
-  assert.equal(get("Deudas de personas"), 69000);
+  assert.equal(get("Deudas de personas"), 62000);
   assert.equal(get("Galan (ASX: GLN)"), 0);
 });
 
@@ -49,6 +49,18 @@ test("desgloses suman el monto de la cuenta", () => {
   for (const c of r.cuentas) {
     assert.equal(c.componentes.reduce((s, x) => s + x.monto, 0), c.monto_clp, c.cuenta);
   }
+});
+
+test("deuda de tarjetas en dólares se convierte al dólar del día", () => {
+  const tc = calcular(entrada()).cuentas.find((c) => c.cuenta === "Deudas TC")!;
+  const m = Object.fromEntries(tc.componentes.map((x) => [x.nombre, x.monto]));
+  assert.equal(m["Visa"], -10037200);
+  assert.equal(m["Visa (US$211)"], -219147); // 211 × 1.038,61
+  assert.equal(m["Mastercard (US$230)"], -238880); // 230 × 1.038,61
+  assert.match(tc.detalle, /más US\$441 al dólar de \$1\.038,61/);
+  // con otro dólar cambia solo la parte en dólares
+  const tc2 = calcular(entrada(parametros[0], 1000)).cuentas.find((c) => c.cuenta === "Deudas TC")!;
+  assert.equal(tc2.monto_clp, -30243417 - 441000);
 });
 
 test("serie estimada: 44 puntos, el último el 31 oct 2026 = patrimonio", () => {
@@ -71,7 +83,7 @@ test("orden de cubitos: positivas, ceros, negativas", () => {
 
 test("cambiar un monto actualiza todo", () => {
   const p = { ...parametros[0], etoro_actual_usd: 9000 };
-  assert.notEqual(calcular(entrada(p)).patrimonio, 88279345);
+  assert.notEqual(calcular(entrada(p)).patrimonio, 58138697);
 });
 
 test("formato chileno", () => {

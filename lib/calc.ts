@@ -9,9 +9,11 @@ export type Params = {
   etoro_inicio_usd: number;
   etoro_actual_usd: number;
   etoro_desde: string;
+  actualizado?: string; // fecha (YYYY-MM-DD) de la última actualización de montos
 };
 export type Aporte = { instrumento: string; tipo: string; aporte_clp: number };
-export type Componente = { cuenta: string; componente: string; monto_clp: number };
+// deuda_usd (opcional): parte de la deuda que está en dólares; se convierte al dólar del día y se resta.
+export type Componente = { cuenta: string; componente: string; monto_clp: number; deuda_usd?: number };
 export type Registro = { fecha: string; patrimonio_clp: number; nota: string };
 export type Dolar = { rate: number; date: string; fuente: "api" | "respaldo" };
 export type Hoy = { y: number; m: number; d: number };
@@ -50,7 +52,19 @@ export function calcular(i: {
     monto_clp: etoroMonto,
     detalle: `Acciones en EE.UU.: ${usd(p.etoro_actual_usd)} al dólar de ${tasaDolar(dolar.rate)}`,
   };
-  const base = [partidas[0], etoro, ...partidas.slice(1)];
+  // Cuentas con deuda en dólares (p. ej. tarjetas): se suma al monto en pesos, al dólar del día.
+  const conUsd = (c: Partida): Partida => {
+    const lista = componentes.filter((x) => x.cuenta === c.cuenta && x.deuda_usd);
+    if (!lista.length) return c;
+    const extra = lista.reduce((s, x) => s + r0(x.deuda_usd! * dolar.rate), 0);
+    const totalUsd = lista.reduce((s, x) => s + x.deuda_usd!, 0);
+    return {
+      ...c,
+      monto_clp: c.monto_clp - extra,
+      detalle: `${c.detalle}, más ${usd(totalUsd)} al dólar de ${tasaDolar(dolar.rate)}`,
+    };
+  };
+  const base = [partidas[0], etoro, ...partidas.slice(1)].map(conUsd);
 
   const patrimonio = base.reduce((s, c) => s + c.monto_clp, 0);
   const activos = base.filter((c) => c.monto_clp > 0).reduce((s, c) => s + c.monto_clp, 0);
@@ -95,7 +109,12 @@ export function calcular(i: {
     } else {
       comps = componentes
         .filter((x) => x.cuenta === c.cuenta)
-        .map((x) => ({ nombre: x.componente, monto: x.monto_clp }));
+        .flatMap((x) => [
+          { nombre: x.componente, monto: x.monto_clp },
+          ...(x.deuda_usd
+            ? [{ nombre: `${x.componente} (${usd(x.deuda_usd)})`, monto: -r0(x.deuda_usd * dolar.rate) }]
+            : []),
+        ]);
     }
     const dif = c.monto_clp - comps.reduce((s, x) => s + x.monto, 0);
     if (dif !== 0) comps.push({ nombre: "Sin desglosar", monto: dif });

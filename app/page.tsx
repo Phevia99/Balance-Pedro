@@ -14,7 +14,7 @@ export const dynamic = "force-dynamic"; // la fecha de hoy cambia los meses tran
 export default async function Page() {
   const dolar = await obtenerDolar();
   const r = calcular({ ...datos, dolar, hoy: hoyChile() });
-  const fechaDatos = datos.historial.map((h) => h.fecha).sort().at(-1) ?? dolar.date;
+  const fechaDatos = datos.params.actualizado ?? datos.historial.map((h) => h.fecha).sort().at(-1) ?? dolar.date;
 
   return (
     <main>

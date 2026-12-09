@@ -2,27 +2,24 @@
  {
   "cuenta": "Banco",
   "componente": "Cuenta 1",
-  "monto_clp": 83188
+  "monto_clp": 565779
  },
  {
   "cuenta": "Banco",
   "componente": "Cuenta 2",
-  "monto_clp": 2537221
- },
- {
-  "cuenta": "Banco",
-  "componente": "Cuenta 3",
-  "monto_clp": 2350000
+  "monto_clp": 4436107
  },
  {
   "cuenta": "Deudas TC",
   "componente": "Visa",
-  "monto_clp": -390705
+  "monto_clp": -10037200,
+  "deuda_usd": 211
  },
  {
   "cuenta": "Deudas TC",
   "componente": "Mastercard",
-  "monto_clp": -145614
+  "monto_clp": -20206217,
+  "deuda_usd": 230
  },
  {
   "cuenta": "Acciones IBH",
@@ -56,7 +53,7 @@
  },
  {
   "cuenta": "Deudas de personas",
-  "componente": "Tu papá",
-  "monto_clp": 69000
+  "componente": "Sergio",
+  "monto_clp": 62000
  }
 ]
