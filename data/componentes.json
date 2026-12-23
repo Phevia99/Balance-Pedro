@@ -2,24 +2,32 @@
  {
   "cuenta": "Banco",
   "componente": "Cuenta 1",
-  "monto_clp": 565779
+  "monto_clp": 1676977
  },
  {
   "cuenta": "Banco",
   "componente": "Cuenta 2",
-  "monto_clp": 4436107
+  "monto_clp": 2986107
  },
  {
   "cuenta": "Deudas TC",
-  "componente": "Visa",
-  "monto_clp": -10037200,
-  "deuda_usd": 211
+  "componente": "Visa (nacional)",
+  "monto_clp": -27544173
  },
  {
   "cuenta": "Deudas TC",
-  "componente": "Mastercard",
-  "monto_clp": -20206217,
-  "deuda_usd": 230
+  "componente": "Visa (internacional, US$200)",
+  "monto_clp": -211000
+ },
+ {
+  "cuenta": "Deudas TC",
+  "componente": "Mastercard (nacional)",
+  "monto_clp": -26850000
+ },
+ {
+  "cuenta": "Deudas TC",
+  "componente": "Mastercard (internacional)",
+  "monto_clp": -230000
  },
  {
   "cuenta": "Acciones IBH",
@@ -59,11 +67,46 @@
  {
   "cuenta": "Deuda de Kaiken",
   "componente": "Saldo a tu favor",
-  "monto_clp": 29179288
+  "monto_clp": 52390968
  },
  {
   "cuenta": "Deudas de personas",
-  "componente": "Sergio",
-  "monto_clp": 62000
+  "componente": "Mamá",
+  "monto_clp": 104452
+ },
+ {
+  "cuenta": "Deudas de personas",
+  "componente": "Sergio · Matri 1",
+  "monto_clp": 86930
+ },
+ {
+  "cuenta": "Deudas de personas",
+  "componente": "Sergio · Matri 2",
+  "monto_clp": 257800
+ },
+ {
+  "cuenta": "Deudas de personas",
+  "componente": "Sergio · Matri 3",
+  "monto_clp": 680160
+ },
+ {
+  "cuenta": "Deudas de personas",
+  "componente": "Sergio · Matri Alka",
+  "monto_clp": 25440
+ },
+ {
+  "cuenta": "Deudas de personas",
+  "componente": "Sergio · Matri 4",
+  "monto_clp": 11460
+ },
+ {
+  "cuenta": "Deudas de personas",
+  "componente": "Sergio · Depósito random",
+  "monto_clp": 50000
+ },
+ {
+  "cuenta": "Deudas de personas",
+  "componente": "Sergio · Hamburguesa",
+  "monto_clp": 12000
  }
 ]
