@@ -21,12 +21,12 @@ const entrada = (p = parametros[0], rate = 1038.61) => ({
 test("cifras de VERIFICACION.md", () => {
   const r = calcular(entrada());
   assert.equal(r.etoro.monto, 8776255);
-  assert.equal(r.patrimonio, 87317985);
+  assert.equal(r.patrimonio, 91067985);
   assert.equal(r.liquido, 64817985);
-  assert.equal(r.acciones, 22500000);
+  assert.equal(r.acciones, 26250000);
   assert.equal(r.meses, 44);
-  assert.equal(r.ahorro, 1984500);
-  assert.equal(r.proyeccion12, 111131981);
+  assert.equal(r.ahorro, 2069727);
+  assert.equal(r.proyeccion12, 115904708);
   assert.equal(r.deudaTC, -30701444);
   assert.equal(r.kaiken, 29179288);
   assert.equal(r.netoTcKaiken, -1522156);
@@ -83,7 +83,7 @@ test("orden de cubitos: positivas, ceros, negativas", () => {
 
 test("cambiar un monto actualiza todo", () => {
   const p = { ...parametros[0], etoro_actual_usd: 9000 };
-  assert.notEqual(calcular(entrada(p)).patrimonio, 87317985);
+  assert.notEqual(calcular(entrada(p)).patrimonio, 91067985);
 });
 
 test("formato chileno", () => {

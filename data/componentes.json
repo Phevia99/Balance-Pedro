@@ -52,6 +52,11 @@
   "monto_clp": 3750000
  },
  {
+  "cuenta": "Acciones IBH",
+  "componente": "Bono Q4 2026",
+  "monto_clp": 3750000
+ },
+ {
   "cuenta": "Deuda de Kaiken",
   "componente": "Saldo a tu favor",
   "monto_clp": 29179288

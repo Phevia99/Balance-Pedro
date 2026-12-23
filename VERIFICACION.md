@@ -1,16 +1,16 @@
 # Verificación: cifras esperadas
 
 Con el dólar = 1.038,61 y fecha de hoy = 27 de noviembre de 2026 (44 meses con sueldo pagado), el sitio debe mostrar
-(montos actualizados el 9 de diciembre de 2026; las pruebas de `lib/calc.test.ts` usan estas cifras):
+(montos actualizados el 23 de diciembre de 2026; las pruebas de `lib/calc.test.ts` usan estas cifras):
 
 | Concepto | Valor esperado |
 |---|---|
 | Etoro en pesos | $8.776.255 |
-| Patrimonio total | $87.317.985 |
+| Patrimonio total | $91.067.985 |
 | Líquido | $64.817.985 |
-| Acciones IBH | $22.500.000 |
-| Ahorro mensual | $1.984.500 |
-| Proyección a 12 meses | $111.131.981 |
+| Acciones IBH | $26.250.000 (7 bonos Quarter de $3.750.000, el último Q4 2026) |
+| Ahorro mensual | $2.069.727 |
+| Proyección a 12 meses | $115.904.708 |
 | Deudas TC | −$30.701.444 (en pesos: Visa $10.037.200 + Mastercard $20.206.217; en dólares: US$211 + US$230 = US$441 → $458.027) |
 | Deuda de Kaiken | $29.179.288 |
 | Neto Kaiken − TC | −$1.522.156 |
