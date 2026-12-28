@@ -2,32 +2,22 @@
  {
   "cuenta": "Banco",
   "componente": "Cuenta 1",
-  "monto_clp": 1676977
+  "monto_clp": 1184698
  },
  {
   "cuenta": "Banco",
   "componente": "Cuenta 2",
-  "monto_clp": 2986107
+  "monto_clp": 910804
  },
  {
   "cuenta": "Deudas TC",
-  "componente": "Visa (nacional)",
-  "monto_clp": -27544173
+  "componente": "Visa",
+  "monto_clp": -519381
  },
  {
   "cuenta": "Deudas TC",
-  "componente": "Visa (internacional, US$200)",
-  "monto_clp": -211000
- },
- {
-  "cuenta": "Deudas TC",
-  "componente": "Mastercard (nacional)",
-  "monto_clp": -26850000
- },
- {
-  "cuenta": "Deudas TC",
-  "componente": "Mastercard (internacional)",
-  "monto_clp": -230000
+  "componente": "Mastercard",
+  "monto_clp": -651490
  },
  {
   "cuenta": "Acciones IBH",
@@ -65,14 +55,29 @@
   "monto_clp": 3750000
  },
  {
-  "cuenta": "Deuda de Kaiken",
-  "componente": "Saldo a tu favor",
-  "monto_clp": 52390968
+  "cuenta": "Deudas de personas",
+  "componente": "Mamá · Bencina",
+  "monto_clp": 40000
  },
  {
   "cuenta": "Deudas de personas",
-  "componente": "Mamá",
-  "monto_clp": 104452
+  "componente": "Mamá · Psicóloga",
+  "monto_clp": 64452
+ },
+ {
+  "cuenta": "Deudas de personas",
+  "componente": "Mamá · Advil Flo",
+  "monto_clp": 40500
+ },
+ {
+  "cuenta": "Deudas de personas",
+  "componente": "Papá 1",
+  "monto_clp": 129229
+ },
+ {
+  "cuenta": "Deudas de personas",
+  "componente": "Papá 2",
+  "monto_clp": 21145
  },
  {
   "cuenta": "Deudas de personas",

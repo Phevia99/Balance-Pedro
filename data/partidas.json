@@ -8,20 +8,20 @@
  {
   "cuenta": "Banco",
   "tipo": "banco",
-  "monto_clp": 4663084,
-  "detalle": "Dos cuentas: 1.676.977 + 2.986.107"
+  "monto_clp": 2095502,
+  "detalle": "Dos cuentas: 1.184.698 + 910.804"
  },
  {
   "cuenta": "Deuda de Kaiken",
   "tipo": "por_cobrar",
-  "monto_clp": 52390968,
-  "detalle": "Lo que te debe la empresa, para pagar tus tarjetas"
+  "monto_clp": 0,
+  "detalle": "La empresa no te debe nada"
  },
  {
   "cuenta": "Deudas de personas",
   "tipo": "por_cobrar",
-  "monto_clp": 1228242,
-  "detalle": "Tu mamá te debe 104.452 y Sergio 1.123.790"
+  "monto_clp": 1419116,
+  "detalle": "Sergio 1.123.790, mamá 144.952 y papá 150.374"
  },
  {
   "cuenta": "Galan (ASX: GLN)",
@@ -38,7 +38,7 @@
  {
   "cuenta": "Deudas TC",
   "tipo": "deuda",
-  "monto_clp": -54835173,
-  "detalle": "Visa 27.755.173 (nacional + internacional) + Mastercard 27.080.000"
+  "monto_clp": -1170871,
+  "detalle": "Visa 519.381 + Mastercard 651.490"
  }
 ]
